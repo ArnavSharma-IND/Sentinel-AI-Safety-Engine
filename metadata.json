@@ -1,0 +1,6 @@
+{
+  "name": "AI Safety Checklist Generator",
+  "description": "Enterprise-grade safety compliance analysis and checklist generator for engineering systems, codebases, and physical projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
